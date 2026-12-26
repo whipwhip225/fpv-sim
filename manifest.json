@@ -1,0 +1,1 @@
+{"name": "FPV Freestyle Sim", "short_name": "FPV Sim", "start_url": "./index.html", "scope": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#132029", "theme_color": "#132029", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
